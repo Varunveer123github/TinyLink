@@ -1,0 +1,78 @@
+
+--- ERROR at 2025-11-21T15:57:57.714Z ---
+Error: getaddrinfo ENOTFOUND base
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:00:05.423Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:00:07.383Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:00:08.678Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:00:27.911Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:04:29.524Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:04:30.584Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:04:31.596Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:04:37.593Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:05:26.332Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:05:27.269Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T16:05:27.956Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
+
+--- ERROR at 2025-11-21T17:54:21.371Z ---
+AggregateError [ECONNREFUSED]: 
+    at C:\Users\pande\Desktop\TinyLink\backend\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async exports.createLink (C:\Users\pande\Desktop\TinyLink\backend\src\controllers\linksController.js:27:20)
